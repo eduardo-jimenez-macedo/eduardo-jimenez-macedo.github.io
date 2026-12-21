@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Edwin Eduardo Jiménez Macedo · Licenciado en Enfermería</title>
-<meta name="description" content="Edwin Eduardo Jiménez Macedo, licenciado en enfermería (UAGro) y técnico laboratorista clínico. Cuidado humano, pensamiento clínico, criterio y eficacia. Autor de “Ten un retiro digno” y creador de Vitalis.">
+<meta name="description" content="Edwin Eduardo Jiménez Macedo, licenciado en enfermería (UAGro) en Taxco, Guerrero, con interés en enfermería quirúrgica y perioperatoria. Técnico laboratorista clínico (CBTIS 82). Autor de “Ten un retiro digno” y creador de Vitalis.">
 <meta name="author" content="Edwin Eduardo Jiménez Macedo">
 <link rel="canonical" href="https://eduardo-jimenez-macedo.github.io/">
 <meta property="og:type" content="profile">
@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://eduardo-jimenez-macedo.github.io/">
 <meta property="og:locale" content="es_MX">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Edwin Eduardo Jiménez Macedo","url":"https://eduardo-jimenez-macedo.github.io/","email":"e.eduardojm@outlook.com","jobTitle":"Licenciado en Enfermería","description":"Licenciado en enfermería, técnico laboratorista clínico, autor del libro Ten un retiro digno y creador de la app Vitalis.","alumniOf":{"@type":"CollegeOrUniversity","name":"Universidad Autónoma de Guerrero"},"workLocation":{"@type":"Place","name":"Taxco de Alarcón, Guerrero, México"},"knowsAbout":["Enfermería","Laboratorio clínico","Pensamiento clínico","Finanzas personales","Inteligencia artificial","Desarrollo de apps"],"sameAs":["https://github.com/eduardo-jimenez-macedo"]}
+{"@context":"https://schema.org","@type":"Person","name":"Edwin Eduardo Jiménez Macedo","url":"https://eduardo-jimenez-macedo.github.io/","email":"e.eduardojm@outlook.com","jobTitle":"Licenciado en Enfermería","description":"Licenciado en enfermería, técnico laboratorista clínico, autor del libro Ten un retiro digno y creador de la app Vitalis.","alumniOf":[{"@type":"CollegeOrUniversity","name":"Universidad Autónoma de Guerrero"},{"@type":"EducationalOrganization","name":"Centro de Bachillerato Tecnológico Industrial y de Servicios No. 82"}],"workLocation":{"@type":"Place","name":"Taxco de Alarcón, Guerrero, México"},"knowsAbout":["Enfermería","Enfermería quirúrgica","Cuidados perioperatorios","Seguridad del paciente","Laboratorio clínico","Pensamiento clínico","Finanzas personales","Inteligencia artificial","Desarrollo de apps"],"sameAs":["https://github.com/eduardo-jimenez-macedo"]}
 </script>
 <style>
 :root{--bg:#fbfbfd;--bg2:#f2f2f7;--card:#fff;--ink:#1d1d1f;--mute:#6e6e73;--line:#d2d2d7;--blue:#0071e3;--green:#34c759}
@@ -76,6 +76,27 @@ h3{font-size:21px;letter-spacing:-.015em;font-weight:600}
 .cover b{font-size:30px;line-height:1.08;letter-spacing:-.02em;color:#fff}.cover span{color:rgba(255,255,255,.8);font-size:14px;margin-top:8px}
 .tags{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}.tags span{border:1px solid #38383a;border-radius:980px;padding:6px 16px;font-size:15px;color:#d2d2d7}
 @media(max-width:700px){.book{grid-template-columns:1fr}.cover{max-width:230px}}
+
+.mv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.mvc{border-radius:28px;padding:36px 30px;color:#fff;min-height:280px}
+.mvc h3{font-size:15px;font-weight:600;opacity:.8;margin-bottom:20px}.mvc p{font-size:clamp(20px,2.2vw,24px);line-height:1.25;letter-spacing:-.015em;font-weight:600}
+.mvc.a{background:linear-gradient(150deg,#0a84ff,#5e5ce6)}.mvc.b{background:linear-gradient(150deg,#30b94d,#0a84ff)}.mvc.c{background:linear-gradient(150deg,#ff375f,#bf5af2)}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.qgrid .tile{min-height:250px}.qgrid .tile h3{font-size:23px}.qgrid .tile p{font-size:16.5px}
+.tile{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}.tile:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.1)}
+.tabs{display:flex;gap:4px;background:var(--bg2);padding:5px;border-radius:14px;overflow-x:auto;margin-bottom:26px}
+.tabs button{flex:1;white-space:nowrap;border:0;background:transparent;color:var(--mute);font:inherit;font-size:15px;font-weight:500;padding:10px 16px;border-radius:10px;cursor:pointer;transition:background .25s,color .25s,box-shadow .25s}
+.tabs button[aria-selected=true]{background:var(--card);color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.panel p{font-size:clamp(19px,2.3vw,23px);font-weight:500;letter-spacing:-.01em;margin-bottom:20px}
+.panel ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px}
+.panel li{background:var(--bg2);border-radius:14px;padding:14px 18px;font-size:16.5px}
+.panel li::before{content:"✓";color:var(--green);font-weight:700;margin-right:10px}
+.panel:not([hidden]){animation:pin .45s cubic-bezier(.2,.7,.2,1)}
+@keyframes pin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .8s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .8s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:no-preference){.photo,.pill,#inicio h1,#inicio .lead,.btns{animation:pin .9s cubic-bezier(.2,.7,.2,1) both}.pill{animation-delay:.1s}#inicio h1{animation-delay:.2s}#inicio .lead{animation-delay:.32s}.btns{animation-delay:.44s}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
 /* legal */
 .legal h2{font-size:clamp(26px,3.6vw,36px)}.legal h3{font-size:18px;margin-top:26px}
 .legal p,.legal li{color:var(--mute);font-size:16px;margin-top:8px}.legal ul{padding-left:22px}.legal small{color:var(--mute)}
@@ -84,7 +105,7 @@ footer{padding:36px 22px calc(36px + env(safe-area-inset-bottom));text-align:cen
 </head>
 <body>
 <nav aria-label="Principal">
-<a href="#inicio">Inicio</a><a href="#perfil">Perfil</a><a href="#valores">Valores</a><a href="#formacion">Formación</a><a href="#apps">Apps</a><a href="#libro">Libro</a><a href="#contacto">Contacto</a><a href="#privacidad">Privacidad</a>
+<a href="#inicio">Inicio</a><a href="#perfil">Perfil</a><a href="#mision">Misión</a><a href="#valores">Cualidades</a><a href="#campo">Enfermería</a><a href="#formacion">Formación</a><a href="#apps">Apps</a><a href="#libro">Libro</a><a href="#contacto">Contacto</a><a href="#privacidad">Privacidad</a>
 </nav>
 <main>
 
@@ -92,9 +113,9 @@ footer{padding:36px 22px calc(36px + env(safe-area-inset-bottom));text-align:cen
 <div class="wrap">
 <!-- FOTO: guarda tu foto como img/foto.jpg y reemplaza "EJ" por: <img src="img/foto.jpg" alt="Edwin Eduardo Jiménez Macedo"> -->
 <div class="photo" aria-label="Espacio para foto de perfil">EJ</div>
-<span class="pill">Licenciado en Enfermería</span>
+<span class="pill">Licenciado en Enfermería · Interés en enfermería quirúrgica</span>
 <h1>Edwin Eduardo<br>Jiménez Macedo</h1>
-<p class="lead">Cuido con criterio clínico y trato humano. Y creo tecnología que le devuelve tiempo al paciente.</p>
+<p class="lead">Enfermero por vocación. Trabajo para que cada paciente reciba una atención segura, bien fundamentada y digna.</p>
 <div class="btns"><a class="btn" href="#contacto">Contactar</a><a class="btn alt" href="#perfil">Conocer mi perfil</a></div>
 </div>
 </section>
@@ -102,36 +123,65 @@ footer{padding:36px 22px calc(36px + env(safe-area-inset-bottom));text-align:cen
 <section id="perfil" class="gray">
 <div class="narrow profile">
 <h2>Perfil profesional</h2>
-<p class="statement">Soy licenciado en enfermería por la Universidad Autónoma de Guerrero. <span>Formado primero como técnico laboratorista clínico, veo al paciente completo: lo que se ve en la cama y lo que dicen los resultados.</span></p>
-<p class="body">Trabajo con una idea simple: la mejor atención combina ciencia, criterio y calidez. Por eso uso la tecnología para quitar carga operativa y dedicar el tiempo al cuidado individualizado, con pensamiento clínico y un trato profundamente humano.</p>
+<p class="statement">Soy licenciado en enfermería por la Universidad Autónoma de Guerrero. <span>Me formé primero como técnico laboratorista clínico en el CBTIS 82, así que entiendo al paciente desde la cama y desde sus resultados.</span></p>
+<p class="body">Creo en una enfermería que une ciencia, criterio y calidez, que se actualiza todo el tiempo y que se atreve a mejorar la forma en que se aprende y se cuida. Me interesa especialmente el ámbito hospitalario y la enfermería quirúrgica, donde la precisión y el trabajo en equipo lo son todo.</p>
 </div>
 </section>
 
-<section id="valores">
+<section id="mision">
 <div class="wrap">
-<div class="sec-head center"><h2>Cómo ejerzo la enfermería</h2><p class="lead">Cuatro principios guían cada decisión que tomo con un paciente.</p></div>
-<div class="values">
-<article class="tile"><div class="ico c-red"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9.3-9A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z"/></svg></div><h3>Humanismo</h3><p>Cada persona es más que un diagnóstico. Escucho, acompaño y cuido con respeto y empatía.</p></article>
-<article class="tile"><div class="ico c-blue"><svg viewBox="0 0 24 24"><path d="M6 3v6a6 6 0 0 0 12 0V3M12 15v3a3 3 0 0 0 6 0v-1"/><circle cx="18" cy="15" r="1.5"/></svg></div><h3>Pensamiento clínico</h3><p>Observo, analizo y relaciono datos para anticipar riesgos y actuar con fundamento científico.</p></article>
-<article class="tile"><div class="ico c-purple"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/></svg></div><h3>Criterio</h3><p>Priorizo con serenidad, decido con juicio profesional y asumo la responsabilidad de mis acciones.</p></article>
-<article class="tile"><div class="ico c-green"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Eficacia</h3><p>Hago lo correcto, bien y a tiempo. Optimizo cada proceso para que la atención llegue más rápido y mejor.</p></article>
+<div class="sec-head center"><h2>Mi misión y mi visión</h2><p class="lead">Lo que hago hoy y hacia dónde quiero llevar la profesión.</p></div>
+<div class="mv">
+<article class="mvc a"><h3>Misión</h3><p>Brindar cuidado seguro, humano y basado en evidencia, donde cada persona sea tratada con dignidad desde que llega hasta que se va.</p></article>
+<article class="mvc b"><h3>Visión</h3><p>Una enfermería que investiga, innova y enseña mejor, con profesionales que aprenden de forma continua y ponen al paciente en el centro.</p></article>
+<article class="mvc c"><h3>Lo que quiero aportar</h3><p>Ideas e investigación para mejorar cómo se aprende enfermería y cómo se brinda el trato digno, con tecnología cuando ayuda y con vocación siempre.</p></article>
 </div>
 </div>
 </section>
 
-<section id="formacion" class="gray">
+<section id="valores" class="gray">
+<div class="wrap">
+<div class="sec-head"><h2>Lo que me define como enfermero</h2><p class="lead">Seis cualidades que llevo a cada turno.</p></div>
+<div class="qgrid">
+<article class="tile"><div class="ico c-red"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9.3-9A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z"/></svg></div><h3>Vocación de servicio</h3><p>Elegí esta profesión para acompañar a las personas en sus momentos más vulnerables.</p></article>
+<article class="tile"><div class="ico c-orange"><svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0"/></svg></div><h3>Trato digno</h3><p>Llamo al paciente por su nombre, explico lo que voy a hacer y respeto su privacidad y sus decisiones.</p></article>
+<article class="tile"><div class="ico c-blue"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg></div><h3>Pensamiento clínico</h3><p>Valoro, interpreto y anticipo. Un cambio pequeño detectado a tiempo puede cambiar el desenlace.</p></article>
+<article class="tile"><div class="ico c-green"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6zM9 12l2 2 4-4"/></svg></div><h3>Seguridad del paciente</h3><p>Verifico, registro y comunico con claridad. Los errores se previenen con método.</p></article>
+<article class="tile"><div class="ico c-purple"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2"/></svg></div><h3>Criterio y eficacia</h3><p>Mantengo la calma bajo presión y priorizo lo urgente sin perder de vista lo importante.</p></article>
+<article class="tile"><div class="ico c-blue"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zM8 7h6M8 11h6"/></svg></div><h3>Aprendizaje continuo</h3><p>Me actualizo, pregunto y comparto lo que aprendo. Enseñar también es cuidar.</p></article>
+</div>
+</div>
+</section>
+
+<section id="campo">
+<div class="narrow">
+<div class="sec-head"><h2>Un campo amplio</h2><p class="lead">La enfermería es mucho más que acompañar al médico. Estas son algunas de sus áreas de trabajo.</p></div>
+<div class="tabs" role="tablist" aria-label="Áreas de la enfermería">
+<button role="tab" aria-selected="true" aria-controls="p0" id="t0">Cuidado directo</button>
+<button role="tab" aria-selected="false" aria-controls="p1" id="t1" tabindex="-1">Quirófano</button>
+<button role="tab" aria-selected="false" aria-controls="p2" id="t2" tabindex="-1">Gestión y calidad</button>
+<button role="tab" aria-selected="false" aria-controls="p3" id="t3" tabindex="-1">Docencia e investigación</button>
+</div>
+<div class="panel" role="tabpanel" id="p0" aria-labelledby="t0"><p>El corazón de la profesión: estar al lado del paciente.</p><ul><li>Valoración y signos vitales</li><li>Administración de medicamentos</li><li>Curaciones y manejo de heridas</li><li>Higiene, confort y movilización</li><li>Educación al paciente y su familia</li><li>Registros clínicos</li></ul></div>
+<div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" hidden><p>Mi área de mayor interés: la enfermería quirúrgica, o perioperatoria, que cuida al paciente antes, durante y después de la cirugía.</p><ul><li>Preparación y recepción del paciente</li><li>Asepsia y antisepsia</li><li>Instrumentación y circulación en cirugía</li><li>Control de material e instrumental</li><li>Seguridad quirúrgica y verificación</li><li>Recuperación postanestésica</li></ul></div>
+<div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden><p>Organizar bien el servicio también salva vidas.</p><ul><li>Organización del turno y del servicio</li><li>Prevención de infecciones</li><li>Indicadores de calidad</li><li>Guías y protocolos</li><li>Trabajo con el equipo multidisciplinario</li></ul></div>
+<div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden><p>Una profesión que crece porque se estudia y se enseña.</p><ul><li>Educación para la salud en la comunidad</li><li>Tutoría de estudiantes</li><li>Investigación en enfermería</li><li>Innovación en cómo se aprende</li></ul></div>
+</div>
+</section>
+
+<section id="formacion">
 <div class="narrow">
 <div class="sec-head"><h2>Formación y trayectoria</h2></div>
 <div class="group">
 <div class="row"><div class="ico c-blue"><svg viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5zM6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></div><div><h3>Licenciatura en Enfermería</h3><p>Universidad Autónoma de Guerrero</p></div><time>2020 – 2026</time></div>
-<div class="row"><div class="ico c-green"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M8 15h8"/></svg></div><div><h3>Técnico laboratorista clínico</h3><p>Carrera técnica concluida</p></div><time>Julio 2020</time></div>
+<div class="row"><div class="ico c-green"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M8 15h8"/></svg></div><div><h3>Técnico laboratorista clínico</h3><p>CBTIS 82</p></div><time>Julio 2020</time></div>
 <div class="row"><div class="ico c-red"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><div><h3>Voluntario, campaña de oftalmología</h3><p>Hospital General IMSS-Bienestar “Adolfo Prieto”, Taxco</p></div><time>2025</time></div>
 <div class="row"><div class="ico c-orange"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M10 21V10M14 21V10M19 21V10M2 10l10-6 10 6"/></svg></div><div><h3>Finanzas y banca</h3><p>Estudio autodidacta y curso de la CONDUSEF</p></div><time>Desde 2021</time></div>
 </div>
 </div>
 </section>
 
-<section id="reconocimiento">
+<section id="reconocimiento" class="gray">
 <div class="wrap proof">
 <div>
 <h2>Reconocido en campo</h2>
@@ -144,7 +194,7 @@ footer{padding:36px 22px calc(36px + env(safe-area-inset-bottom));text-align:cen
 </div>
 </section>
 
-<section id="apps" class="gray">
+<section id="apps">
 <div class="wrap">
 <div class="sec-head"><h2>Tecnología al servicio del cuidado</h2><p class="lead">Dos apps nacidas de problemas que viví de cerca.</p></div>
 <div class="values">
@@ -168,7 +218,7 @@ footer{padding:36px 22px calc(36px + env(safe-area-inset-bottom));text-align:cen
 
 <section id="contacto">
 <div class="narrow center">
-<h2>¿Buscas enfermería con criterio y vocación?</h2>
+<h2>Si tu equipo busca vocación y criterio, hablemos</h2>
 <p class="lead" style="margin-bottom:32px">Escríbeme. Con gusto platicamos.</p>
 <a class="btn" href="mailto:e.eduardojm@outlook.com">e.eduardojm@outlook.com</a>
 <p style="margin-top:22px"><a href="https://github.com/eduardo-jimenez-macedo">GitHub</a></p>
@@ -206,5 +256,16 @@ footer{padding:36px 22px calc(36px + env(safe-area-inset-bottom));text-align:cen
 <p>© 2026 Edwin Eduardo Jiménez Macedo · Taxco de Alarcón, Guerrero, México</p>
 <p style="margin-top:8px"><a href="#terminos">Términos</a><a href="#privacidad">Privacidad</a><a href="enfermeria/">Vitalis</a><a href="finanzas/">Finanzas</a></p>
 </footer>
+<script>
+(function(){
+var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+function sel(i){tabs.forEach(function(t,k){var on=k===i;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!on})}
+tabs.forEach(function(t,i){t.addEventListener('click',function(){sel(i)});t.addEventListener('keydown',function(e){var n=e.key==='ArrowRight'?i+1:e.key==='ArrowLeft'?i-1:null;if(n===null)return;n=(n+tabs.length)%tabs.length;sel(n);tabs[n].focus()})});
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var els=document.querySelectorAll('.tile,.mvc,.row,.sec-head,.statement');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+els.forEach(function(el,i){el.classList.add('rv');el.style.setProperty('--d',(i%3)*.08+'s');io.observe(el)});
+})();
+</script>
 </body>
 </html>
